@@ -118,3 +118,10 @@ A Python-based game project featuring gameplay screens and levels.
 <p align="center">
   <sub>Designed with curiosity and a passion for technology · Aditya Lotlikar</sub>
 </p>
+---
+
+### 🎮 Developer Mode: ON
+
+> Building projects, exploring new technologies, and turning ideas into code.
+
+![Status](https://img.shields.io/badge/Status-Always_Learning-brightgreen)
