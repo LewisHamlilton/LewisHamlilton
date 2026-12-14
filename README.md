@@ -125,3 +125,7 @@ A Python-based game project featuring gameplay screens and levels.
 > Building projects, exploring new technologies, and turning ideas into code.
 
 ![Status](https://img.shields.io/badge/Status-Always_Learning-brightgreen)
+
+### 📌 Project Development Approach
+
+My projects focus on practical problem-solving through software engineering, data science, and AI. I aim to build solutions with clear documentation, maintainable code, and technologies suited to the problem.
