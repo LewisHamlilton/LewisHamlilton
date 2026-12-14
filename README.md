@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="pixel-banner.gif" width="100%" alt="Aditya Lotlikar - Pixel Art Developer Banner">
+</p>
 # Hey, I'm Aditya Lotlikar! 👋
 
 ### Computer Engineering | Full-Stack Developer | AI & Data Science Enthusiast
